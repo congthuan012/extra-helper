@@ -1,0 +1,23 @@
+{
+  "name": "thuan/extra-helper",
+  "description": "Extra helper utilities for Laravel 11 (DDD Architecture)",
+  "type": "library",
+  "autoload": {
+    "psr-4": {
+      "Thuan\\ExtraHelper\\": "src/"
+    },
+    "files": []
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Thuan\\ExtraHelper\\Providers\\ExtraHelperServiceProvider"
+      ],
+      "aliases": {}
+    }
+  },
+  "require": {
+    "php": "^8.2",
+    "illuminate/support": "^12.0"
+  }
+}

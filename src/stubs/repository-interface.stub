@@ -1,0 +1,10 @@
+<?php
+
+namespace {{ namespace }};
+
+use Thuan\ExtraHelper\Contracts\Repositories\RepositoryInterface;
+
+interface {{ interface }} extends RepositoryInterface
+{
+}
+

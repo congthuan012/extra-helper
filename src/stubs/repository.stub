@@ -1,0 +1,16 @@
+<?php
+
+namespace {{ namespace }};
+
+use {{ modelNamespace }};
+use Thuan\ExtraHelper\Repositories\BaseRepository;
+{{ interfaceUse }}
+
+class {{ class }} extends BaseRepository{{ interfaceImplement }}
+{
+    public function getModel()
+    {
+        return {{ model }}::class;
+    }
+}
+
